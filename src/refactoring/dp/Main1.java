@@ -5,7 +5,6 @@ import java.util.*;
 public class Main1 {
     public int solution(int num) {
         int[] arr = new int[num];
-
         arr[0] = 1;
         arr[1] = 2;
 
@@ -19,7 +18,6 @@ public class Main1 {
         Main1 m = new Main1();
         BufferedReader br = new BufferedReader(new InputStreamReader(System.in));
         int num = Integer.parseInt(br.readLine());
-
         System.out.println(m.solution(num));
     }
 }
