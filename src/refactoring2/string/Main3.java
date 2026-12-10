@@ -1,4 +1,4 @@
-package refactoring2;
+package refactoring2.string;
 
 import java.io.*;
 import java.util.*;
